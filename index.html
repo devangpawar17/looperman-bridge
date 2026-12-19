@@ -109,8 +109,18 @@
 
     /* Hero */
     .hero {
-      padding: 76px 0 56px;
+      padding: 64px 0 56px;
       text-align: center;
+    }
+
+    .hero-logo {
+      width: 84px;
+      height: 84px;
+      border-radius: 20px;
+      display: block;
+      margin: 0 auto 22px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.65), 0 0 28px rgba(34, 197, 94, 0.18);
+      border: 1px solid var(--border-strong);
     }
 
     .pill {
@@ -351,6 +361,8 @@
   <main class="container">
     <!-- Hero -->
     <section class="hero">
+      <img class="hero-logo" src="icon.png" alt="Looperman Bridge Logo" />
+
       <div class="pill mono">
         <span class="dot"></span>
         v1.0.0 &middot; Free VST3 + Desktop App &middot; Windows 64-bit
