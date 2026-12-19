@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "downloadUrl": "https://github.com/devangpawar17/looperman-bridge/releases/download/v1.0.0/Looperman-DAW-Companion-AllInOne-Setup-1.0.0.exe",
+  "pageUrl": "https://devangpawar17.github.io/looperman-bridge/",
+  "notes": "Initial Windows release: Looperman Bridge VST3 (embedded browser, Signalsmith Stretch pitch-locked sync, Project Key Auto-Match, Drag Synced 24-bit WAV, Waveform Trim, Search & Favorites) + Desktop Companion App."
+}
